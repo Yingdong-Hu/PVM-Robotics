@@ -1,3 +1,5 @@
+
+
 # For Pre-Trained Vision Models in Motor Control, Not All Policy Learning Methods are Created Equal
 This is a repository containing the code for the paper:
 
@@ -79,7 +81,7 @@ After downloading a pre-trained vision model, place it under `PVM-Robotics/pretr
 
 - Download the expert demonstrations for all tasks from [here](https://drive.google.com/file/d/1FLHtXdcnC86n38BEDDN_LVtmF16lgiRh/view?usp=sharing).
 - Unzip `expert_demos.zip` and place the `expert_demos` directory into `PVM-Robotics/expert_demos`.
-- set the `path/to/dir` portion of the `root_dir` path variable in `cfgs/config.yaml` to the path of the PVM-Robotics repository.
+- set the `path/to/dir` portion of the `root_dir` path variable in `src/cfgs/config.yaml` to the path of the PVM-Robotics repository.
 
 ## Train Agents
 
